@@ -1,0 +1,26 @@
+# ── Python ───────────────────────────────────────────────
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.egg-info/
+dist/
+build/
+*.egg
+
+# ── Jupyter ──────────────────────────────────────────────
+.ipynb_checkpoints/
+
+# ── Data (downloaded dictionaries) ──────────────────────
+data/
+
+# ── Environment / IDE ───────────────────────────────────
+.env
+.venv/
+.vscode/
+*.code-workspace
+
+# ── OS artifacts ─────────────────────────────────────────
+.DS_Store
+Thumbs.db
+Desktop.ini
